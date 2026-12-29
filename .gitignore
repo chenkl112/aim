@@ -1,8 +1,9 @@
 /*
 !/.gitignore
-!/README.md
 !/robocore-ax650/
 !/aim-web/
+!/README.md
+!/项目结构与代码风格.md
 
 records/
 accuracy-exact-*/
