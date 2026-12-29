@@ -1,0 +1,26 @@
+{
+  "checked_at": "2026-11-30 20:30:17 +0800",
+  "runtime_state": "MainPID=8711\nNRestarts=0\nActiveState=active\n",
+  "web_npu_percent": 6,
+  "driver_top": "core:vnpu-Non\ntime:79\nperiod:1000000\nutilization:6%\n\n\n",
+  "profiling_enabled": "1",
+  "sample_30s": {
+    "first_model_tasks": 860,
+    "last_model_tasks": 1999,
+    "web_percent": [
+      9,
+      9,
+      9,
+      10
+    ]
+  },
+  "cause": [
+    "profiling startup ran before proc driver node existed",
+    "MVS camera held deleted USB device handle after disconnect/re-enumeration"
+  ],
+  "recovery": [
+    "systemd runtime restart released old camera handle",
+    "enabled ax650-npu-statistics.timer; check every 10 seconds, only enable if not enabled"
+  ],
+  "limitation": "USB disconnect root cause and SDK close hang not fixed"
+}

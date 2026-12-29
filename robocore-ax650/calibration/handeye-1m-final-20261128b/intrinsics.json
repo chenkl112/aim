@@ -1,0 +1,172 @@
+{
+  "camera_id": "Hikrobot-2BDFA3694213-DA3694213",
+  "image_width": 1440,
+  "image_height": 1080,
+  "grid_type": "symmetric_circles",
+  "grid_columns": 7,
+  "grid_rows": 7,
+  "circle_center_spacing_mm": 20.0,
+  "exposure_us": 8000,
+  "camera_matrix": [
+    [
+      1815.012479796879,
+      0.0,
+      715.3707947551105
+    ],
+    [
+      0.0,
+      1814.662682872118,
+      581.5914130042491
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "distortion_model": "opencv_plumb_bob",
+  "distortion_order": [
+    "k1",
+    "k2",
+    "p1",
+    "p2",
+    "k3"
+  ],
+  "distortion_coefficients": [
+    -0.05212390892398781,
+    -0.05690825297457493,
+    0.0016278858334787634,
+    -0.0011327502312613437,
+    0.589152908671999
+  ],
+  "rms_reprojection_error_px": 0.19133379718060953,
+  "views": 28,
+  "per_view_rms_px": [
+    0.28282657265663147,
+    0.35880687832832336,
+    0.17664700746536255,
+    0.22999723255634308,
+    0.2264593243598938,
+    0.28042230010032654,
+    0.10675634443759918,
+    0.31231689453125,
+    0.3459227979183197,
+    0.154515340924263,
+    0.20504631102085114,
+    0.058903273195028305,
+    0.10013337433338165,
+    0.06593726575374603,
+    0.16757288575172424,
+    0.08179941773414612,
+    0.07859179377555847,
+    0.08040840923786163,
+    0.08744234591722488,
+    0.0674293264746666,
+    0.0697595551609993,
+    0.12967252731323242,
+    0.1340019404888153,
+    0.13784897327423096,
+    0.18408474326133728,
+    0.1237664669752121,
+    0.12111688405275345,
+    0.32832369208335876
+  ],
+  "images": [
+    "../images/view_001.png",
+    "../images/view_002.png",
+    "../images/view_003.png",
+    "../images/view_004.png",
+    "../images/view_005.png",
+    "../images/view_006.png",
+    "../images/view_007.png",
+    "../images/view_008.png",
+    "../images/view_009.png",
+    "../images/view_010.png",
+    "../images/view_011.png",
+    "../images/view_012.png",
+    "../images/view_013.png",
+    "../images/view_014.png",
+    "../images/view_015.png",
+    "../images/view_016.png",
+    "../images/view_018.png",
+    "../images/view_019.png",
+    "../images/view_020.png",
+    "../images/view_021.png",
+    "../images/view_024.png",
+    "../images/view_025.png",
+    "../images/view_026.png",
+    "../images/view_027.png",
+    "../images/view_028.png",
+    "../images/view_029.png",
+    "../images/view_030.png",
+    "../images/view_031.png"
+  ],
+  "quality_note": "Reprojection error measures fit to these captures; inspect edge coverage and undistortion before use.",
+  "included_view_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    18,
+    19,
+    20,
+    21,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31
+  ],
+  "excluded_view_numbers": [
+    17,
+    22,
+    23
+  ],
+  "excluded_view_reason": "Incorrect circle-center detections, confirmed by annotated images and planar-grid geometric residuals; raw images and captures are preserved.",
+  "held_out_validation": {
+    "training_views": 22,
+    "test_views": 6,
+    "rms_px": 0.19891408706710695,
+    "per_view": [
+      {
+        "view": 1,
+        "rms_px": 0.28511539101600647
+      },
+      {
+        "view": 6,
+        "rms_px": 0.2924308478832245
+      },
+      {
+        "view": 11,
+        "rms_px": 0.2089298963546753
+      },
+      {
+        "view": 16,
+        "rms_px": 0.08053550869226456
+      },
+      {
+        "view": 24,
+        "rms_px": 0.07238823920488358
+      },
+      {
+        "view": 29,
+        "rms_px": 0.12335546314716339
+      }
+    ]
+  }
+}

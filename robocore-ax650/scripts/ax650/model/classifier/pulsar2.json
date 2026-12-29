@@ -1,0 +1,45 @@
+{
+  "model_type": "ONNX",
+  "npu_mode": "NPU1",
+  "quant": {
+    "input_configs": [
+      {
+        "tensor_name": "input",
+        "calibration_dataset": "CALIBRATION_TAR",
+        "calibration_size": 74,
+        "calibration_mean": [
+          0
+        ],
+        "calibration_std": [
+          255
+        ]
+      }
+    ],
+    "calibration_method": "MSE",
+    "precision_analysis": false
+  },
+  "input_processors": [
+    {
+      "tensor_name": "input",
+      "tensor_format": "GRAY",
+      "src_format": "GRAY",
+      "src_dtype": "U8",
+      "src_layout": "NHWC",
+      "csc_mode": "NoCSC",
+      "mean": [
+        0
+      ],
+      "std": [
+        255
+      ]
+    }
+  ],
+  "output_processors": [],
+  "compiler": {
+    "check": 0
+  },
+  "onnx_opt": {
+    "disable_onnx_optimization": true,
+    "enable_onnxsim": false
+  }
+}

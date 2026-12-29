@@ -1,0 +1,25 @@
+{
+  "compiler": "Pulsar2 8.0 commit 718b376e",
+  "input": "1x32x32x1 U8 grayscale NHWC, normalized by 255 in compiled input processor",
+  "output": "FP32 1x9 logits; original CPU softmax and 0.8 threshold retained",
+  "quantization": "MSE PTQ of original FP32 trained weights; 74 crops from existing 64 real Gazebo calibration frames",
+  "validation_scope": "74 calibration + 6 held-out crops, labels and 0.8 threshold decisions agree; all are from this simulator digit-3 scene, not a nine-class dataset accuracy evaluation",
+  "files": {
+    "tiny_resnet.onnx": {
+      "sha256": "9f45670da9e61f31b60c12efb08c8a7522ff56cc220c7fa9907283ce7e730179",
+      "bytes": 1105322
+    },
+    "tiny_resnet_ax650.axmodel": {
+      "sha256": "7d1338f7b89077a1f9dc209a6d3b9e371768efe061fafc9fd40b5fca83b7e39e",
+      "bytes": 294987
+    },
+    "calibration.tar": {
+      "sha256": "33237ef42ac79dbc0a4d847e122d2e838e6fe31381492b5890bfec0d2b9b69ad",
+      "bytes": 194560
+    },
+    "tiny_resnet_static.onnx": {
+      "sha256": "391f0f6e8ae511a21b3c5bba56cd72804cadb2cbde5585e2ed1139390c4fdfef",
+      "bytes": 1108676
+    }
+  }
+}

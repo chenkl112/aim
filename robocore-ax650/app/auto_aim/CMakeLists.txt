@@ -1,0 +1,5 @@
+include("${CMAKE_CURRENT_LIST_DIR}/../../cmake/RobocoreTargets.cmake")
+robocore_add_targets(COMPONENTS core legacy)
+if(ROBOCORE_WITH_VISION)
+    robocore_add_targets(COMPONENTS vision)
+endif()

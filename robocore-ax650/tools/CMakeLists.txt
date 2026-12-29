@@ -1,0 +1,5 @@
+include("${CMAKE_CURRENT_LIST_DIR}/../cmake/RobocoreTargets.cmake")
+robocore_add_targets(COMPONENTS base math image)
+if(ROBOCORE_WITH_FOXGLOVE)
+    robocore_add_targets(COMPONENTS foxglove)
+endif()

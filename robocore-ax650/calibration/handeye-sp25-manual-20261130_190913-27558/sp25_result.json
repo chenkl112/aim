@@ -1,0 +1,406 @@
+{
+  "method": "SOLVEPNP_IPPE + CALIB_HAND_EYE_TSAI",
+  "upstream": "https://github.com/chenkl112/sp_vision_25",
+  "created_utc": "20261130T111547020131Z",
+  "passed": false,
+  "assumptions": [
+    "The board and base remain fixed; yaw/pitch axes intersect at a fixed gimbal origin. Every t_gimbal2world is zero, as in the upstream solver.",
+    "R_gimbal2imubody is a supplied, fixed input. Its physical axes and quaternion direction are not independently verified by hand-eye residuals.",
+    "Quaternion order is wxyz and its rotation maps IMU body to absolute coordinates.",
+    "All stored centers retain the same physical board-point identities across poses. Images are not redetected or reordered by this solver.",
+    "IPPE selects the same single PnP solution as the upstream implementation; planar pose ambiguity still requires adequate tilted observations.",
+    "A numerical validation pass does not independently validate mechanical assumptions or establish aiming accuracy."
+  ],
+  "candidate_files": [],
+  "session": {
+    "protocol": "995ae3f",
+    "quaternion": "wxyz, IMU body to absolute",
+    "source_config_sha256": "71fc144c36d56bf8f7fe5037637bd5a121287fda9f930e51b47412e1bff879c7",
+    "board": "fixed 7x7 symmetric circles, 20 mm pitch",
+    "sampling": "stationary poses; image and UART timestamps on the same board clock",
+    "upstream": "https://github.com/chenkl112/sp_vision_25",
+    "upstream_commit": "604e11943b7dc3a8b466cce6d72079e5d271b2b7",
+    "solver": "SOLVEPNP_IPPE + CALIB_HAND_EYE_TSAI",
+    "exposure_us": 50000.0,
+    "serial_commands": "none",
+    "image_coordinates": "raw unrotated 1440x1080",
+    "preview_rotation_deg": 180,
+    "ordering": "continuous image-grid orientation; board must remain fixed"
+  },
+  "source_config_sha256": "71fc144c36d56bf8f7fe5037637bd5a121287fda9f930e51b47412e1bff879c7",
+  "input_image_coordinates": "raw unrotated 1440x1080",
+  "poses": 20,
+  "recommended_pose_count": 20,
+  "R_gimbal2imubody_fixed": [
+    [
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "physical_gimbal_frame_independently_verified": false,
+  "translation_method": "Tsai hand-eye; all t_gimbal2world = 0; mm converted to m",
+  "thresholds": {
+    "max_rotation_deg": 1.0,
+    "max_position_m": 0.03,
+    "policy": "every training, held-out and final-fit pose must pass; no outlier removal"
+  },
+  "validation": {
+    "passed": false,
+    "training": {
+      "indices": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        13,
+        14,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rotation_rms_deg": 5.73544572546468,
+      "rotation_max_deg": 8.853416908365823,
+      "position_rms_m": 0.04096863717954183,
+      "position_max_m": 0.07146636672945109
+    },
+    "held_out": {
+      "indices": [
+        0,
+        5,
+        10,
+        15
+      ],
+      "rotation_rms_deg": 4.926042001994246,
+      "rotation_max_deg": 8.746722122470961,
+      "position_rms_m": 0.03949340540769066,
+      "position_max_m": 0.07301387610104013
+    },
+    "R_camera2gimbal": [
+      [
+        0.042120074417240305,
+        -0.05921327974244624,
+        0.9973563489712335
+      ],
+      [
+        -0.9970623910045744,
+        -0.06640798936135361,
+        0.03816500220389615
+      ],
+      [
+        0.0639725548600897,
+        -0.9960340187218131,
+        -0.06183644373302566
+      ]
+    ],
+    "t_camera2gimbal_m": [
+      0.18208953319717097,
+      -0.11224003757113464,
+      0.002818597925994696
+    ],
+    "rotation_errors_deg": [
+      8.746722122470961,
+      8.844576483183905,
+      8.853416908365823,
+      8.05298326047695,
+      6.251363084625474,
+      2.3163771871369216,
+      2.4466147376513505,
+      2.16849888011333,
+      2.1444873732868452,
+      2.3062765566490344,
+      2.042991256668961,
+      2.6271233514355203,
+      2.857362649543827,
+      3.7600166075604076,
+      3.442054258712838,
+      3.319487126953324,
+      6.905612773712769,
+      7.38514791539312,
+      7.815757161614835,
+      6.388586050388238
+    ],
+    "position_errors_m": [
+      0.07301387610104013,
+      0.07146636672945109,
+      0.0649745430666518,
+      0.05385035761523796,
+      0.03904227436978529,
+      0.017778431856662308,
+      0.017242856780473055,
+      0.015724790337376286,
+      0.01501023790999138,
+      0.014680702670609627,
+      0.014598279798973204,
+      0.028230929813405418,
+      0.030424221603643702,
+      0.023443767974103594,
+      0.020831844074037542,
+      0.019460415389084267,
+      0.03734007229795559,
+      0.04217205992774618,
+      0.050128754187921815,
+      0.06102711694903627
+    ],
+    "reference_board_R_world": [
+      [
+        -0.5127567828501405,
+        0.024488286876009624,
+        0.8581845987006832
+      ],
+      [
+        -0.8561263237557987,
+        0.06022313115379848,
+        -0.51324545029295
+      ],
+      [
+        -0.06425106546630174,
+        -0.9978845114941459,
+        -0.009914751965348518
+      ]
+    ],
+    "reference_board_position_world_m": [
+      0.6829880655210735,
+      -0.21273695943665027,
+      0.09382596860829978
+    ],
+    "motion_singular_values_rad": [
+      0.7491982699389405,
+      0.3372439970005271,
+      0.01790905430315351
+    ],
+    "translation_design_rank": 6,
+    "translation_condition": 28.73211321780458
+  },
+  "R_camera2gimbal": [
+    [
+      -0.34369797185249706,
+      -0.08910047624074133,
+      0.9348437352189686
+    ],
+    [
+      -0.939059615688994,
+      0.026011330880286954,
+      -0.34276879794968923
+    ],
+    [
+      0.006224333419639754,
+      -0.995682939393615,
+      -0.09261070064507604
+    ]
+  ],
+  "t_camera2gimbal": [
+    0.14284929852842446,
+    -0.1523619498096254,
+    -0.015623702946180578
+  ],
+  "final_fit": {
+    "summary": {
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rotation_rms_deg": 4.406313889449832,
+      "rotation_max_deg": 6.732500783540146,
+      "position_rms_m": 0.025562361613758758,
+      "position_max_m": 0.04659150820454143
+    },
+    "rotation_errors_deg": [
+      5.855821051922918,
+      6.163165102036584,
+      6.623916890866114,
+      6.39100420111017,
+      5.336427194596515,
+      2.167992679492386,
+      2.0847023335059105,
+      1.503198471547443,
+      1.244109767571039,
+      1.0050970212318593,
+      0.5624211293171681,
+      3.2563540166460405,
+      3.200170240337876,
+      3.3525342900659383,
+      2.7060466105958483,
+      2.3686273461286333,
+      5.237426073771293,
+      5.850481299145783,
+      6.732500783540146,
+      6.054351594293301
+    ],
+    "position_errors_m": [
+      0.04006743939646175,
+      0.04027650674436126,
+      0.03789517848300909,
+      0.03224388489572052,
+      0.024043029610072597,
+      0.011909550501194278,
+      0.010829127169437628,
+      0.007857719345806402,
+      0.005922995512125722,
+      0.0029588911330352507,
+      0.0028733957392206677,
+      0.027709227744401994,
+      0.026263081252017467,
+      0.016464387960828192,
+      0.01303483154624923,
+      0.012228816367310533,
+      0.0208406833114066,
+      0.025157259399318645,
+      0.033590140267975216,
+      0.04659150820454143
+    ],
+    "board_R_world": [
+      [
+        -0.14010530315349573,
+        0.0720157345673748,
+        0.9875141710390736
+      ],
+      [
+        -0.9845442296793834,
+        0.09571945097098143,
+        -0.14666440096644015
+      ],
+      [
+        -0.10508645884840649,
+        -0.9927998391823686,
+        0.05749187321845515
+      ]
+    ],
+    "board_position_world_m": [
+      0.7092017401188692,
+      0.03241883424558732,
+      0.15219863354761803
+    ],
+    "motion_singular_values_rad": [
+      1.0118443709813298,
+      0.33894513904172063,
+      0.018966883778348636
+    ],
+    "translation_design_rank": 6,
+    "translation_condition": 30.019291065186355
+  },
+  "measured_translation_comparison": {
+    "historical_measured_t_camera2gimbal_m": [
+      0.17,
+      0.08,
+      0.008
+    ],
+    "tsai_minus_measured_m": [
+      -0.027150701471575556,
+      -0.23236194980962538,
+      -0.023623702946180578
+    ],
+    "difference_norm_m": 0.23513254910926062,
+    "used_for_fit_or_candidate": false,
+    "note": "Historical user measurement in the stated gimbal frame; frame convention and fixed-pivot geometry require independent verification."
+  },
+  "park_crosscheck": {
+    "status": "computed",
+    "used_for_fit_or_pass_decision": false,
+    "rotation_difference_deg": 71.59209493963408,
+    "translation_difference_m": 0.2314254567953084,
+    "R_camera2gimbal": [
+      [
+        -0.9988169515210341,
+        0.04284515370209576,
+        -0.02299978605335122
+      ],
+      [
+        0.022061622229615135,
+        -0.022242296785308348,
+        -0.9995091620763366
+      ],
+      [
+        -0.043335691742832624,
+        -0.9988341068656179,
+        0.021270749475870192
+      ]
+    ],
+    "t_camera2gimbal_m": [
+      -0.08600595140485683,
+      -0.18660280308980218,
+      -0.018876485991192907
+    ]
+  },
+  "reprojection_rms_px": [
+    0.2235502302646637,
+    0.20423433184623718,
+    0.1793687641620636,
+    0.224017933011055,
+    0.30897724628448486,
+    0.21985575556755066,
+    0.1821138560771942,
+    0.18185660243034363,
+    0.14426462352275848,
+    0.0919681265950203,
+    0.17177550494670868,
+    0.1290101408958435,
+    0.1561404913663864,
+    0.309876024723053,
+    0.1885526180267334,
+    0.21462364494800568,
+    0.3013220429420471,
+    0.32687073945999146,
+    0.4725140929222107,
+    0.18802648782730103
+  ],
+  "max_reprojection_px": 1.0,
+  "input_images": [
+    "images/pose_001.png",
+    "images/pose_002.png",
+    "images/pose_003.png",
+    "images/pose_004.png",
+    "images/pose_005.png",
+    "images/pose_006.png",
+    "images/pose_007.png",
+    "images/pose_008.png",
+    "images/pose_009.png",
+    "images/pose_010.png",
+    "images/pose_011.png",
+    "images/pose_012.png",
+    "images/pose_013.png",
+    "images/pose_014.png",
+    "images/pose_015.png",
+    "images/pose_016.png",
+    "images/pose_017.png",
+    "images/pose_018.png",
+    "images/pose_019.png",
+    "images/pose_020.png"
+  ],
+  "pnp_translation_units": "mm"
+}

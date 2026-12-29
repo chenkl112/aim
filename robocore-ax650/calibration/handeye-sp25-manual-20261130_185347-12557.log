@@ -1,0 +1,2 @@
+SP25_CAPTURE_READY http://127.0.0.1:8765 calibration/handeye-sp25-manual-20261130_185347-12557
+{"event": "capture", "count": 1, "reprojection_rms_px": 0.09454511106014252, "yaw_deg": -31.864726869396893, "pitch_deg": -7.78416243527042}

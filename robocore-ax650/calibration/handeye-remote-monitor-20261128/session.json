@@ -1,0 +1,7 @@
+{
+  "protocol": "995ae3f",
+  "quaternion": "wxyz, IMU body to absolute",
+  "source_config_sha256": "62ec04c1c7ca172dd08c67d877b54c8cd13123a2405aa986b583b682532051d5",
+  "board": "fixed symmetric circles 7x7, pitch 0.02 m; O and +X manually identified",
+  "sampling": "stationary poses; image and UART timestamps on the same board clock"
+}

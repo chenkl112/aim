@@ -1,0 +1,21 @@
+SP25_CAPTURE_READY http://127.0.0.1:8765 calibration/handeye-sp25-manual-20261130_190913-27558
+{"event": "capture", "count": 1, "reprojection_rms_px": 0.17773617804050446, "yaw_deg": -19.845905853051217, "pitch_deg": 1.558161823583195}
+{"event": "capture", "count": 2, "reprojection_rms_px": 0.14622488617897034, "yaw_deg": -22.575206293349513, "pitch_deg": 1.4916754585189145}
+{"event": "capture", "count": 3, "reprojection_rms_px": 0.12053798139095306, "yaw_deg": -28.568030291121467, "pitch_deg": 1.4803174135686294}
+{"event": "capture", "count": 4, "reprojection_rms_px": 0.13781188428401947, "yaw_deg": -33.55033884987863, "pitch_deg": 0.7776742343320334}
+{"event": "capture", "count": 5, "reprojection_rms_px": 0.21074089407920837, "yaw_deg": -38.12409278248061, "pitch_deg": -0.5430816441519796}
+{"event": "capture", "count": 6, "reprojection_rms_px": 0.14217470586299896, "yaw_deg": -38.04649069229413, "pitch_deg": -3.3676949449602915}
+{"event": "capture", "count": 7, "reprojection_rms_px": 0.1427721530199051, "yaw_deg": -35.663716803252214, "pitch_deg": -3.348690846942331}
+{"event": "capture", "count": 8, "reprojection_rms_px": 0.09924744814634323, "yaw_deg": -31.11640557213727, "pitch_deg": -3.347436263716043}
+{"event": "capture", "count": 9, "reprojection_rms_px": 0.08637810498476028, "yaw_deg": -28.48723419496133, "pitch_deg": -3.3374605245837743}
+{"event": "capture", "count": 10, "reprojection_rms_px": 0.08978550136089325, "yaw_deg": -23.439489645845185, "pitch_deg": -3.3385405006811175}
+{"event": "capture", "count": 11, "reprojection_rms_px": 0.15327908098697662, "yaw_deg": -19.60390422803942, "pitch_deg": -3.3377019759153805}
+{"event": "capture", "count": 12, "reprojection_rms_px": 0.11604537814855576, "yaw_deg": -19.441661032484586, "pitch_deg": -6.647466658942525}
+{"event": "capture", "count": 13, "reprojection_rms_px": 0.11247283965349197, "yaw_deg": -22.96945578815614, "pitch_deg": -7.158851064788767}
+{"event": "capture", "count": 14, "reprojection_rms_px": 0.09735118597745895, "yaw_deg": -30.606273014237797, "pitch_deg": -7.18847749207594}
+{"event": "capture", "count": 15, "reprojection_rms_px": 0.08848675340414047, "yaw_deg": -35.13754432583685, "pitch_deg": -7.208410178077173}
+{"event": "capture", "count": 16, "reprojection_rms_px": 0.12907177209854126, "yaw_deg": -38.04310232437937, "pitch_deg": -7.23425585664959}
+{"event": "capture", "count": 17, "reprojection_rms_px": 0.20160824060440063, "yaw_deg": -37.95855873226331, "pitch_deg": -9.721158569215682}
+{"event": "capture", "count": 18, "reprojection_rms_px": 0.11596745997667313, "yaw_deg": -34.90525518600381, "pitch_deg": -9.720784825670872}
+{"event": "capture", "count": 19, "reprojection_rms_px": 0.10569117963314056, "yaw_deg": -29.432713015876498, "pitch_deg": -9.729915175028394}
+{"event": "capture", "count": 20, "reprojection_rms_px": 0.09384568780660629, "yaw_deg": -22.195598968688955, "pitch_deg": -9.710121506081407}

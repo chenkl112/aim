@@ -1,0 +1,23 @@
+{
+  "units": "mm",
+  "coordinate_convention": "forward-left-up (FLU), as viewed from behind the gimbal",
+  "pitch_axis_forward_of_yaw_axis_mm": 4.68,
+  "rear_reference_plane": "pitch axis translated backward by 4.68 mm to the yaw-axis plane",
+  "camera_rear_forward_of_reference_plane_mm": 118.48,
+  "camera_optical_axis_left_of_barrel_axis_mm": 77.64,
+  "camera_optical_axis_above_reference_plane_mm": 9.0,
+  "rear_to_optical_center_forward_mm": null,
+  "t_in_yaw_reference_frame_mm": [
+    "118.48 + d",
+    77.64,
+    9.0
+  ],
+  "t_in_pitch_pivot_frame_mm": [
+    "113.80 + d",
+    77.64,
+    9.0
+  ],
+  "d_definition": "forward distance from camera rear to lens optical center; unknown",
+  "status": "user confirmed reference-plane measurements; longitudinal optical-center offset remains unknown",
+  "deployment_applied": false
+}

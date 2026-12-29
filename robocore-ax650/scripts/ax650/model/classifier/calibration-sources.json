@@ -1,0 +1,372 @@
+[
+  {
+    "file": "000.png",
+    "source": "000.jpg",
+    "candidate": 3008
+  },
+  {
+    "file": "001.png",
+    "source": "001.jpg",
+    "candidate": 2673
+  },
+  {
+    "file": "002.png",
+    "source": "002.jpg",
+    "candidate": 2598
+  },
+  {
+    "file": "003.png",
+    "source": "003.jpg",
+    "candidate": 2603
+  },
+  {
+    "file": "004.png",
+    "source": "004.jpg",
+    "candidate": 2913
+  },
+  {
+    "file": "005.png",
+    "source": "004.jpg",
+    "candidate": 2847
+  },
+  {
+    "file": "006.png",
+    "source": "005.jpg",
+    "candidate": 2917
+  },
+  {
+    "file": "007.png",
+    "source": "006.jpg",
+    "candidate": 2844
+  },
+  {
+    "file": "008.png",
+    "source": "007.jpg",
+    "candidate": 2926
+  },
+  {
+    "file": "009.png",
+    "source": "008.jpg",
+    "candidate": 2673
+  },
+  {
+    "file": "010.png",
+    "source": "009.jpg",
+    "candidate": 2676
+  },
+  {
+    "file": "011.png",
+    "source": "010.jpg",
+    "candidate": 2763
+  },
+  {
+    "file": "012.png",
+    "source": "011.jpg",
+    "candidate": 2766
+  },
+  {
+    "file": "013.png",
+    "source": "011.jpg",
+    "candidate": 2751
+  },
+  {
+    "file": "014.png",
+    "source": "012.jpg",
+    "candidate": 2914
+  },
+  {
+    "file": "015.png",
+    "source": "013.jpg",
+    "candidate": 2921
+  },
+  {
+    "file": "016.png",
+    "source": "014.jpg",
+    "candidate": 3006
+  },
+  {
+    "file": "017.png",
+    "source": "015.jpg",
+    "candidate": 2753
+  },
+  {
+    "file": "018.png",
+    "source": "016.jpg",
+    "candidate": 2758
+  },
+  {
+    "file": "019.png",
+    "source": "017.jpg",
+    "candidate": 2763
+  },
+  {
+    "file": "020.png",
+    "source": "018.jpg",
+    "candidate": 2832
+  },
+  {
+    "file": "021.png",
+    "source": "018.jpg",
+    "candidate": 2768
+  },
+  {
+    "file": "022.png",
+    "source": "019.jpg",
+    "candidate": 2917
+  },
+  {
+    "file": "023.png",
+    "source": "020.jpg",
+    "candidate": 2844
+  },
+  {
+    "file": "024.png",
+    "source": "021.jpg",
+    "candidate": 2832
+  },
+  {
+    "file": "025.png",
+    "source": "021.jpg",
+    "candidate": 2926
+  },
+  {
+    "file": "026.png",
+    "source": "022.jpg",
+    "candidate": 2755
+  },
+  {
+    "file": "027.png",
+    "source": "023.jpg",
+    "candidate": 2759
+  },
+  {
+    "file": "028.png",
+    "source": "024.jpg",
+    "candidate": 2765
+  },
+  {
+    "file": "029.png",
+    "source": "025.jpg",
+    "candidate": 2914
+  },
+  {
+    "file": "030.png",
+    "source": "026.jpg",
+    "candidate": 2999
+  },
+  {
+    "file": "031.png",
+    "source": "027.jpg",
+    "candidate": 2926
+  },
+  {
+    "file": "032.png",
+    "source": "028.jpg",
+    "candidate": 2673
+  },
+  {
+    "file": "033.png",
+    "source": "028.jpg",
+    "candidate": 2768
+  },
+  {
+    "file": "034.png",
+    "source": "029.jpg",
+    "candidate": 2838
+  },
+  {
+    "file": "035.png",
+    "source": "030.jpg",
+    "candidate": 2763
+  },
+  {
+    "file": "036.png",
+    "source": "031.jpg",
+    "candidate": 2911
+  },
+  {
+    "file": "037.png",
+    "source": "031.jpg",
+    "candidate": 2846
+  },
+  {
+    "file": "038.png",
+    "source": "032.jpg",
+    "candidate": 2916
+  },
+  {
+    "file": "039.png",
+    "source": "033.jpg",
+    "candidate": 2843
+  },
+  {
+    "file": "040.png",
+    "source": "034.jpg",
+    "candidate": 2927
+  },
+  {
+    "file": "041.png",
+    "source": "035.jpg",
+    "candidate": 2754
+  },
+  {
+    "file": "042.png",
+    "source": "036.jpg",
+    "candidate": 2759
+  },
+  {
+    "file": "043.png",
+    "source": "037.jpg",
+    "candidate": 2764
+  },
+  {
+    "file": "044.png",
+    "source": "038.jpg",
+    "candidate": 2912
+  },
+  {
+    "file": "045.png",
+    "source": "038.jpg",
+    "candidate": 2608
+  },
+  {
+    "file": "046.png",
+    "source": "039.jpg",
+    "candidate": 2919
+  },
+  {
+    "file": "047.png",
+    "source": "040.jpg",
+    "candidate": 2846
+  },
+  {
+    "file": "048.png",
+    "source": "041.jpg",
+    "candidate": 3008
+  },
+  {
+    "file": "049.png",
+    "source": "041.jpg",
+    "candidate": 2673
+  },
+  {
+    "file": "050.png",
+    "source": "042.jpg",
+    "candidate": 2674
+  },
+  {
+    "file": "051.png",
+    "source": "043.jpg",
+    "candidate": 2840
+  },
+  {
+    "file": "052.png",
+    "source": "044.jpg",
+    "candidate": 2605
+  },
+  {
+    "file": "053.png",
+    "source": "045.jpg",
+    "candidate": 2994
+  },
+  {
+    "file": "054.png",
+    "source": "046.jpg",
+    "candidate": 2921
+  },
+  {
+    "file": "055.png",
+    "source": "047.jpg",
+    "candidate": 3008
+  },
+  {
+    "file": "056.png",
+    "source": "048.jpg",
+    "candidate": 2753
+  },
+  {
+    "file": "057.png",
+    "source": "049.jpg",
+    "candidate": 2675
+  },
+  {
+    "file": "058.png",
+    "source": "050.jpg",
+    "candidate": 2599
+  },
+  {
+    "file": "059.png",
+    "source": "051.jpg",
+    "candidate": 2603
+  },
+  {
+    "file": "060.png",
+    "source": "052.jpg",
+    "candidate": 2912
+  },
+  {
+    "file": "061.png",
+    "source": "053.jpg",
+    "candidate": 2919
+  },
+  {
+    "file": "062.png",
+    "source": "054.jpg",
+    "candidate": 2845
+  },
+  {
+    "file": "063.png",
+    "source": "055.jpg",
+    "candidate": 2928
+  },
+  {
+    "file": "064.png",
+    "source": "055.jpg",
+    "candidate": 2833
+  },
+  {
+    "file": "065.png",
+    "source": "056.jpg",
+    "candidate": 2675
+  },
+  {
+    "file": "066.png",
+    "source": "057.jpg",
+    "candidate": 2762
+  },
+  {
+    "file": "067.png",
+    "source": "058.jpg",
+    "candidate": 2766
+  },
+  {
+    "file": "068.png",
+    "source": "059.jpg",
+    "candidate": 2834
+  },
+  {
+    "file": "069.png",
+    "source": "060.jpg",
+    "candidate": 2919
+  },
+  {
+    "file": "070.png",
+    "source": "061.jpg",
+    "candidate": 3007
+  },
+  {
+    "file": "071.png",
+    "source": "062.jpg",
+    "candidate": 2672
+  },
+  {
+    "file": "072.png",
+    "source": "062.jpg",
+    "candidate": 2848
+  },
+  {
+    "file": "073.png",
+    "source": "063.jpg",
+    "candidate": 2675
+  }
+]

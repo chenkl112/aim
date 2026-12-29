@@ -1,0 +1,12 @@
+.idea/
+.cache/
+.venv-openvino/
+.venv-format/
+__pycache__/
+*.py[cod]
+tmp/
+build/
+patterns/
+CMakeCache.txt
+*.log
+!/calibration/**/*.log

@@ -1,0 +1,107 @@
+{
+  "source": "sp25_refined_result.json",
+  "source_coordinates": "IMUbody; source R_gimbal2imubody=identity",
+  "destination_coordinates": "forward-left-up (FLU)",
+  "mapping": {
+    "forward": "-IMU.y",
+    "left": "-IMU.x",
+    "up": "-IMU.z"
+  },
+  "mapping_status": "inferred from fitted camera orientation and approximately forward-mounted upright preview; requires independent axis verification",
+  "R_gimbal2imubody_assumed": [
+    [
+      0.0,
+      -1.0,
+      0.0
+    ],
+    [
+      -1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      -1.0
+    ]
+  ],
+  "t_camera2gimbal_m": [
+    0.186604085973512,
+    0.08629265122660154,
+    0.014145835656529309
+  ],
+  "t_camera2gimbal_mm": [
+    186.60408597351199,
+    86.29265122660154,
+    14.145835656529309
+  ],
+  "R_raw_camera2gimbal": [
+    [
+      -0.02827828820242859,
+      0.02332265349509255,
+      0.9993279703131941
+    ],
+    [
+      0.9993303933997544,
+      -0.02256195218427393,
+      0.02880491522512847
+    ],
+    [
+      0.023218596939364986,
+      0.999473367402845,
+      -0.02266902310610064
+    ]
+  ],
+  "R_rotated180_camera2gimbal": [
+    [
+      0.02827828820242859,
+      -0.02332265349509255,
+      0.9993279703131941
+    ],
+    [
+      -0.9993303933997544,
+      0.02256195218427393,
+      0.02880491522512847
+    ],
+    [
+      -0.023218596939364986,
+      -0.999473367402845,
+      -0.02266902310610064
+    ]
+  ],
+  "origin_translation_applied_m": [
+    0,
+    0,
+    0
+  ],
+  "origin_note": "Coordinate axes only; original fixed-pivot model origin retained. The 4.68 mm yaw-pitch axis offset is not an origin correction in this file.",
+  "physical_gimbal_frame_independently_verified": false,
+  "firmware_world_heading_alignment_verified": "numerical consistency on 20 recorded poses; mechanical alignment not independently verified",
+  "mechanical_comparison": {
+    "measured_left_mm": 77.64,
+    "measured_up_mm": 9.0,
+    "left_difference_mm": 8.652651226601535,
+    "up_difference_mm": 5.145835656529309
+  },
+  "applied_to_runtime": true,
+  "R_imuabs2world": [
+    [
+      0,
+      1,
+      0
+    ],
+    [
+      -1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1
+    ]
+  ],
+  "runtime_world_yaw_max_error_deg": 0.116067,
+  "runtime_world_pitch_max_error_deg": 0.0007043,
+  "deployment_manifest": "runtime_deployment.json"
+}

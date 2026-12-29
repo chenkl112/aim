@@ -1,0 +1,14 @@
+{
+  "time": 1796041047.1893613,
+  "config_sha256": "9da3fdea0c9e16687ed1cd2c64b860b2be5df00a1216c5b0ef5f4ce480bc1166",
+  "log_offset": 915584,
+  "config": "config/ax650_rm27.toml",
+  "build": "cmake --build build -j4",
+  "passed_checks": [
+    "calibration_validation",
+    "config_tests",
+    "pose_validation",
+    "projection_equivalence"
+  ],
+  "physical_mount": "inferred; runtime basis checked against 20 recorded feedback poses"
+}

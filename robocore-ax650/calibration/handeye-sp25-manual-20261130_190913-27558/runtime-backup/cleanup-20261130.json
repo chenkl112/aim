@@ -1,0 +1,13 @@
+{
+  "time": 1796040534.4610364,
+  "removed_temporary_calibration_profiles": [
+    {
+      "path": "/root/.cache/sp25-calibration-firefox",
+      "bytes": 131027092
+    },
+    {
+      "path": "/root/.cache/sp25-fullframe-firefox",
+      "bytes": 165102789
+    }
+  ]
+}

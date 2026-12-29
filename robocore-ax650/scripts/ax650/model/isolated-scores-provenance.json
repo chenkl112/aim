@@ -1,0 +1,15 @@
+{
+  "model_sha256": "772ae66b083e2c29acc56d7939b456410ef8c248b9ed0e91f29886a21c59b80b",
+  "float_rewrite_images": 12,
+  "maximum_absolute_output_difference": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "calibration_frames": 120,
+  "heldout_frames": 360,
+  "image_sha256_overlap": 0,
+  "compiler": "Pulsar2 8.0 commit 718b376e",
+  "source_graph_sha256": "a47e9c41da2c3c8ca0960cd49a3e2f28d44f6ac67f5b528f7b5b61bbeb8ae1ca",
+  "note": "Heldout sequence uses identical actual USB JPEG bytes, timestamps and measured gimbal poses for original/old/new replay; classifier is original ONNX for all offline branches."
+}

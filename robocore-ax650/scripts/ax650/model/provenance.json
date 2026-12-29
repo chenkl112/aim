@@ -1,0 +1,113 @@
+{
+  "upstream": "https://github.com/chenkl112/TGU_Robocore_2027",
+  "branch": "auto-aim-v0.1",
+  "commit": "e4b287fe4169b46f07a36399d2d2033df5658d0b",
+  "compiler": "Pulsar2 8.0 commit 718b376e",
+  "target": "AX650 NPU1",
+  "classifier": "original tiny_resnet.onnx, OpenCV DNN CPU",
+  "quantization": "preserve architecture/dequantized trained weights; remove activation fake-quant pairs; MSE calibrate 64 actual Gazebo camera images; split boxes/scores/keypoints; keypoint decoding S16",
+  "files": {
+    "yolov8_640x480.xml": {
+      "sha256": "0da8b888d6adcaed25e1515db6f01a30260eea6b12072c94972e505771305137",
+      "bytes": 744803
+    },
+    "yolov8_640x480.bin": {
+      "sha256": "4b6475e2ae5fd78d32cfca7d7383288348d54bacaefe650f4f4d414dc0285b14",
+      "bytes": 3689884
+    },
+    "tiny_resnet.onnx": {
+      "sha256": "9f45670da9e61f31b60c12efb08c8a7522ff56cc220c7fa9907283ce7e730179",
+      "bytes": 1105322
+    },
+    "yolov8_ax650.axmodel": {
+      "sha256": "b6b7e38e3bc3d066723e677131d5f360507669e17f6770b0525184ff3fe68fce",
+      "bytes": 4396901
+    },
+    "yolov8_640x480.onnx": {
+      "sha256": "13636437239794affbfe449b61999b3c4ae0d02afa1dc01197fb8bc35a3598c6",
+      "bytes": 3950000
+    },
+    "yolov8_ax650_static.onnx": {
+      "sha256": "06d4b948a35cabedb9d37abd1bf964d5ab1a045d6e5a49fbf49b6de3418cbda2",
+      "bytes": 17247650
+    },
+    "yolov8_ax650_split.onnx": {
+      "sha256": "52551217cd694fa07dad26af7a5c36a3b8053bd7e80f233fc913ca70d6020a47",
+      "bytes": 17247621
+    },
+    "sim-calibration.tar": {
+      "sha256": "ec4b465fb92b89b801cd749c495ebb69e8b1e4f52830067b773f95b6ebf73e70",
+      "bytes": 788480
+    }
+  },
+  "selected_compiler_config": {
+    "model_type": "ONNX",
+    "npu_mode": "NPU1",
+    "quant": {
+      "input_configs": [
+        {
+          "tensor_name": "images",
+          "calibration_dataset": "CALIBRATION_TAR",
+          "calibration_size": 64,
+          "calibration_mean": [
+            0,
+            0,
+            0
+          ],
+          "calibration_std": [
+            255,
+            255,
+            255
+          ]
+        }
+      ],
+      "calibration_method": "MSE",
+      "precision_analysis": false,
+      "layer_configs": [
+        {
+          "layer_name": "Multiply_7064",
+          "data_type": "S16",
+          "output_data_type": "S16"
+        },
+        {
+          "layer_name": "/model.28/Mul_4",
+          "data_type": "S16",
+          "output_data_type": "S16"
+        },
+        {
+          "layer_name": "/model.28/Reshape_7",
+          "data_type": "S16",
+          "output_data_type": "S16"
+        }
+      ]
+    },
+    "input_processors": [
+      {
+        "tensor_name": "images",
+        "tensor_format": "RGB",
+        "src_format": "RGB",
+        "src_dtype": "U8",
+        "src_layout": "NHWC",
+        "csc_mode": "NoCSC",
+        "mean": [
+          0,
+          0,
+          0
+        ],
+        "std": [
+          255,
+          255,
+          255
+        ]
+      }
+    ],
+    "output_processors": [],
+    "compiler": {
+      "check": 0
+    },
+    "onnx_opt": {
+      "disable_onnx_optimization": true,
+      "enable_onnxsim": false
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "protocol": "995ae3f",
+  "quaternion": "wxyz, IMU body to absolute",
+  "source_config_sha256": "71fc144c36d56bf8f7fe5037637bd5a121287fda9f930e51b47412e1bff879c7",
+  "board": "fixed 7x7 symmetric circles, 20 mm pitch",
+  "sampling": "stationary poses; image and UART timestamps on the same board clock",
+  "upstream": "https://github.com/chenkl112/sp_vision_25",
+  "upstream_commit": "604e11943b7dc3a8b466cce6d72079e5d271b2b7",
+  "solver": "SOLVEPNP_IPPE + CALIB_HAND_EYE_TSAI",
+  "exposure_us": 50000.0,
+  "serial_commands": "none",
+  "image_coordinates": "raw unrotated 1440x1080",
+  "preview_rotation_deg": 180,
+  "ordering": "continuous image-grid orientation; board must remain fixed"
+}

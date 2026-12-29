@@ -1,0 +1,12 @@
+/*
+!/.gitignore
+!/robocore-ax650/
+!/aim-web/
+
+records/
+accuracy-exact-*/
+eval-current/
+heldout/
+classifier-validation/
+.optimized.bin
+probe-output.bin
