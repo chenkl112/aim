@@ -49,9 +49,9 @@ void rm27_protocol() {
         0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0xa0, 0x3f, 0x00, 0x00, 0x40,
         0xbf, 0x00, 0x00, 0x80, 0x3e, 0x00, 0x00, 0x00, 0xbf, 0xf0, 0xf1};
     const uint8_t expected[] = {
-        0x01, 0x00, 0x00, 0x80, 0x3f, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00,
-        0x00, 0x00, 0x00, 0x00, 0x3e, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00,
-        0x00, 0xb4, 0xcb};
+        0x01, 0x00, 0x00, 0x80, 0x3f, 0x00, 0x00, 0x00, 0x40, 0x00, 0x00, 0x40,
+        0x40, 0x00, 0x00, 0x00, 0x3e, 0x00, 0x00, 0xa0, 0x40, 0x00, 0x00, 0xc0,
+        0x40, 0x40, 0x01};
     std::jthread sender([&](std::stop_token stop) {
         while (!stop.stop_requested()) {
             pty.send(reinterpret_cast<const uint8_t*>("SP"), 2);
@@ -220,8 +220,16 @@ void absolute_targets() {
                 "Absolute target lost feedback offset, double-added feedback, or saturated to a fixed step");
         require(packet.yaw_vel == 0 && packet.yaw_acc == 0 && packet.pitch_vel == 0 &&
                     packet.pitch_acc == 0,
-                "Unexpected velocity or acceleration feedforward");
+                "Zero command feedforward was not preserved");
     }
+    const auto feedforward =
+        peer.command(io::Command{.control = true, .shoot = false, .yaw = 1.25f + 0.02f,
+                                 .yaw_vel = -1.5, .yaw_acc = 2.25, .pitch = 0.125f - 0.02f,
+                                 .pitch_vel = 3.5, .pitch_acc = -4.25});
+    require(feedforward.yaw == 1.25f + 0.02f && feedforward.pitch == 0.125f - 0.02f &&
+                feedforward.yaw_vel == -1.5f && feedforward.yaw_acc == 2.25f &&
+                feedforward.pitch_vel == 3.5f && feedforward.pitch_acc == -4.25f,
+            "Velocity or acceleration feedforward was not transmitted");
     require(peer.command(1.25f, std::nullopt, -1).pitch == -0.3f &&
                 peer.command(1.25f, std::nullopt, 1).pitch == 0.43888f,
             "Pitch limits do not match RM27 firmware radians");
@@ -256,6 +264,9 @@ void hold_feedback() {
                 "Rejected command failed to hold nonzero feedback with firing disabled");
     };
     held(io::Command{}, 1);
+    held(io::Command{.control = false, .yaw_vel = 1, .yaw_acc = 2, .pitch_vel = 3,
+                     .pitch_acc = 4},
+         1);
     held(io::Command{.control = true, .shoot = true, .yaw = 2, .pitch = 0.2,
                      .valid_until = Clock::now() - 1ms}, 1);
     held(io::Command{.control = true, .shoot = true,

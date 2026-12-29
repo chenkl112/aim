@@ -45,6 +45,8 @@ bash scripts/ax650/run_hardware.sh config/ax650_rm27.toml
 控制 mode：0 停控、1 控制但不开火、2 控制且开火。
 最新固件发送 yaw/pitch 为 rad，yaw_vel/pitch_vel 为 rad/s。
 上位机直接使用反馈值；控制增量为 rad，速度为 rad/s，加速度为 rad/s²。固件将 yaw_delta/pitch_delta 从内部目标角度中减去。
+上位机把规划器 MPC 输出的 `yaw_vel`/`yaw_acc`/`pitch_vel`/`pitch_acc` 作为前馈一并下发，
+停控、保持或指令过期时这四个字段清零；当前固件尚未消费它们（见下文联调限制）。
 四元数按固件 wxyz 使用，轴向仍需实机核对。
 
 协议没有弹速和敌方颜色：`gimbal.bullet_speed` 填实测 m/s，

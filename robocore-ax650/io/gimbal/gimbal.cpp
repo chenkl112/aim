@@ -199,6 +199,11 @@ VisionToGimbal Gimbal::packet_locked(const Command& command, uint64_t expected_s
         packet.yaw = static_cast<float>(static_cast<double>(state_.yaw) + yaw_delta);
         packet.pitch = static_cast<float>(std::clamp(
             static_cast<double>(state_.pitch) + pitch_delta, pitch_min_rad, pitch_max_rad));
+        // 规划器 MPC 输出的速度/加速度前馈随控制目标一起下发；非控制与保持分支保持 0。
+        packet.yaw_vel = static_cast<float>(command.yaw_vel);
+        packet.yaw_acc = static_cast<float>(command.yaw_acc);
+        packet.pitch_vel = static_cast<float>(command.pitch_vel);
+        packet.pitch_acc = static_cast<float>(command.pitch_acc);
         // 使用实际线上 float 值校验，避免 double 窄化把门限内的角度舍入到门限外。
         // 规划器检查拦截参考，发送边界检查最新实际反馈；两者同时满足才允许开火。
         const double yaw_error = std::remainder(

@@ -40,12 +40,12 @@ struct __attribute__((packed)) GimbalToVision {
 
 struct __attribute__((packed)) VisionToGimbal {
     uint8_t mode = 0;
-    float yaw = 0;
-    float yaw_vel = 0;
-    float yaw_acc = 0;
-    float pitch = 0;
-    float pitch_vel = 0;
-    float pitch_acc = 0;
+    float yaw = 0;        // rad，绝对目标角（线上字段名为 yaw_delta）
+    float yaw_vel = 0;    // rad/s，角速度前馈
+    float yaw_acc = 0;    // rad/s²，角加速度前馈
+    float pitch = 0;      // rad，绝对目标角（线上字段名为 pitch_delta）
+    float pitch_vel = 0;  // rad/s，角速度前馈
+    float pitch_acc = 0;  // rad/s²，角加速度前馈
     uint16_t crc16 = 0;
 };
 
