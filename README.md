@@ -94,8 +94,6 @@ python3 scripts/ax650/deploy.py root@<板卡地址> --identity ~/.ssh/<密钥>
 
 ## 下位机协议（RM27_Infantry）
 
-当前对接 `TGURM304/RM27_Infantry` 提交 `995ae3f`，完整说明见 [`docs/RM27_SERIAL.md`](robocore-ax650/docs/RM27_SERIAL.md)：
-
 - 下位机 → 上位机：**35 字节** — `mode:u8, q[wxyz]:4f, yaw:f, yaw_vel:f, pitch:f, pitch_vel:f, crc16:u16`
 - 上位机 → 下位机：**27 字节** — `mode:u8, yaw:f, yaw_vel:f, yaw_acc:f, pitch:f, pitch_vel:f, pitch_acc:f, crc16:u16`
 - 小端 IEEE754，无帧头；CRC16 反射多项式 `0x8408`、初值 `0xffff`，计算前 33 / 25 字节，末尾 2 字节小端 CRC
@@ -174,7 +172,6 @@ ctest --test-dir build/io-debug --output-on-failure
 
 ## 项目来源与许可
 
-- 主工程基于本队自有项目 `TGU_Robocore_2027` 的 `auto-aim-v0.1` 分支（核对提交 `e4b287fe4169b46f07a36399d2d2033df5658d0b`），目录职责与代码风格沿用 [`项目结构与代码风格.md`](https://github.com/chenkl112/TGU_Robocore_2027/blob/auto-aim-v0.1/%E9%A1%B9%E7%9B%AE%E7%BB%93%E6%9E%84%E4%B8%8E%E4%BB%A3%E7%A0%81%E9%A3%8E%E6%A0%BC.md)。
 - AX650 适配、RM27 串口接入与实测方法参考 [Astra-Whale/SHtech_auto_aim](https://github.com/Astra-Whale/SHtech_auto_aim) 的 AX650 部署与性能测试经验。
 - 自瞄实现上游为 TongjiSuperPower `sp_vision_25`，MIT 许可证保留在 [`robocore-ax650/LICENSES/sp_vision_25-MIT.txt`](robocore-ax650/LICENSES/sp_vision_25-MIT.txt)。
 - 模型许可与第三方声明见 [`robocore-ax650/LICENSES/README.md`](robocore-ax650/LICENSES/README.md)：YOLO XML 元数据声明 Ultralytics AGPL-3.0，公开分发或商用前请核实模型来源与许可义务。
